@@ -22,3 +22,6 @@ Builder Mode and UI effects loop indefinitely (reduced-motion preference disable
 
 ## Pixel transmission
 The Commit Voyage greeting is now a 5×7 bitmap message formed only by the calendar cells (HELLO! / WELCOME), followed by the real graph and a looping snake. All artistic effects use separate visual layers; the actual dates and counts are unchanged. CSS animations repeat every 24 seconds. GitHub README SVG images cannot reliably detect scrolling into view or restart on viewport entry; the replay links open the artwork separately. Reduced-motion preferences display the actual graph without animation.
+
+## Artwork credits
+Original Builder Mode artwork and conceptual project illustrations. Singularity artwork from [README Templates v1.7.0](https://github.com/Dr-At0mic/README-Templates) (GPL-3.0). Terminal inspired by [Andrew6rant](https://github.com/Andrew6rant/Andrew6rant). Contribution counts are real; project artwork is illustrative. Ambient animations loop continuously; reduced-motion preferences are respected. The original license and vendored notices remain in the repository. The replay links, arcade links and optional Singularity closing card are intentionally omitted from the public profile; their assets and source remain available.

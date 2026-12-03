@@ -60,7 +60,6 @@ for(const [path,svg] of Object.entries(outputs)){
 const picture=(id,alt)=>'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-'+id+'-dark.svg">\n  <img alt="'+alt+'" src="assets/singularity-'+id+'-light.svg" width="100%">\n</picture>';
 const hero=picture('hero','Dhruva Wani — Project Horizon, animated black hole based on GitHub contributions');
 const telemetry=picture('telemetry','Mission telemetry — contribution orbit, active days, streak, stars, followers and language composition');
-const end=picture('end','End of transmission — build beyond the horizon');
 let readme=readFileSync('README.md','utf8');
 const heroPattern=/<picture>\s*<source[^>]*srcset="assets\/singularity-hero-dark\.svg"[^>]*>\s*<img[^>]*>\s*<\/picture>/;
 if(!heroPattern.test(readme))throw Error('Expected existing Singularity artwork');
@@ -68,10 +67,6 @@ readme=readme.replace(heroPattern,hero);
 if(!readme.includes('assets/singularity-telemetry-light.svg')){
   if(!readme.includes('<!-- TELEMETRY:START -->'))throw Error('Telemetry marker missing');
   readme=readme.replace('<!-- TELEMETRY:START -->',telemetry+'\n\n<!-- TELEMETRY:START -->');
-}
-if(!readme.includes('assets/singularity-end-light.svg')){
-  readme=readme.replace(/<sub>Original theme-aware SVG artwork\.[\s\S]*?<\/sub>/,end+'\n\n<sub>Artwork: Singularity from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates v1.7.0</a> (GPL-3.0); terminal inspired by <a href="https://github.com/Andrew6rant/Andrew6rant">Andrew6rant</a>. Generated from GitHub profile data.</sub>');
-  if(!readme.includes('assets/singularity-end-light.svg'))throw Error('Expected footer credit missing');
 }
 mkdirSync('assets',{recursive:true});
 for(const [path,svg] of Object.entries(outputs))writeFileSync(path,svg+'\n');

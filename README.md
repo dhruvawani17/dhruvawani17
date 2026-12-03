@@ -137,14 +137,6 @@ B.Tech in Artificial Intelligence & Data Science at K. J. Somaiya Institute of T
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-voyage-dark.svg"><img alt="Contribution squares spell HELLO! and WELCOME, transform into my real contribution graph, and host a looping snake animation." src="assets/builder-voyage-light.svg" width="100%"></picture>
 
-<div align="center">
-
-[Replay animation — dark](https://raw.githubusercontent.com/dhruvawani17/dhruvawani17/main/assets/builder-voyage-dark.svg) · [Replay — light](https://raw.githubusercontent.com/dhruvawani17/dhruvawani17/main/assets/builder-voyage-light.svg) · **[🎮 PLAY COMMIT SNAKE ↗](https://dhruvawani17.github.io/dhruvawani17/)**
-
-<sub>Pixel greetings are artistic effects; the contribution graph and counts are real. <a href="https://github.com/dhruvawani17/dhruvawani17/actions/workflows/arcade-pages.yml">Arcade deployment status</a> · <a href="https://github.com/dhruvawani17/dhruvawani17/tree/main/arcade">Game source</a></sub>
-
-</div>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-hero-dark.svg">
   <img alt="Dhruva Wani — Project Horizon, animated black hole based on GitHub contributions" src="assets/singularity-hero-light.svg" width="100%">
@@ -176,12 +168,3 @@ Every animated scene here is built with self-contained SVG and code. My contribu
 Open to paid technical internships, collaborations and interesting engineering problems.
 
 <a href="https://github.com/dhruvawani17"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-end-dark.svg"><img alt="Thanks for visiting — stay curious, keep building. Follow my work on GitHub." src="assets/builder-end-light.svg" width="100%"></picture></a>
-
-<details>
-<summary>Original Singularity closing animation</summary>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/singularity-end-dark.svg"><img alt="Original Singularity end of transmission" src="assets/singularity-end-light.svg" width="100%"></picture>
-
-</details>
-
-<sub>Original Builder Mode artwork and conceptual project illustrations. Singularity artwork from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates v1.7.0</a> (GPL-3.0). Terminal inspired by <a href="https://github.com/Andrew6rant/Andrew6rant">Andrew6rant</a>. Contribution counts are real; project artwork is illustrative. Ambient animations loop continuously; reduced-motion preferences are respected.</sub>
