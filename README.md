@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Dhruva Wani — AI/ML, software engineering and intelligent systems" src="assets/hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-hero-dark.svg">
+  <img alt="Dhruva Wani — Project Horizon, animated black hole based on GitHub contributions" src="assets/singularity-hero-light.svg" width="100%">
 </picture>
 
 # Dhruva Wani
@@ -49,6 +49,11 @@ Also building **Datanex**, an AI-assisted data workflow concept spanning cleanin
 
 ## 04 / GitHub telemetry
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-telemetry-dark.svg">
+  <img alt="Mission telemetry — contribution orbit, active days, streak, stars, followers and language composition" src="assets/singularity-telemetry-light.svg" width="100%">
+</picture>
+
 <!-- TELEMETRY:START -->
 | Public original repositories | Stars on those repositories | Primary languages | Followers |
 | :---: | :---: | :---: | :---: |
@@ -64,4 +69,9 @@ Open to paid technical internships and collaborations in AI/ML, software enginee
 [Explore my repositories](https://github.com/dhruvawani17?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/dhruvawani17/) · [Get in touch](mailto:dhruvawani17@gmail.com)
 
 ---
-<sub>Original theme-aware SVG artwork. Design inspiration: <a href="https://github.com/Dr-At0mic/README-Templates">README Templates</a> and <a href="https://github.com/Andrew6rant/Andrew6rant">Andrew6rant</a>.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-end-dark.svg">
+  <img alt="End of transmission — build beyond the horizon" src="assets/singularity-end-light.svg" width="100%">
+</picture>
+
+<sub>Artwork: Singularity from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates v1.7.0</a> (GPL-3.0); terminal inspired by <a href="https://github.com/Andrew6rant/Andrew6rant">Andrew6rant</a>. Generated from GitHub profile data.</sub>
