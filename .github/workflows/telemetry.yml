@@ -7,6 +7,7 @@ on:
       - 'scripts/update_telemetry.py'
       - 'scripts/update_singularity.mjs'
       - 'scripts/generate_builder.mjs'
+      - 'scripts/test_builder_motion.mjs'
       - 'scripts/generate_ui.mjs'
       - 'scripts/generate_journey.mjs'
       - 'scripts/commit_voyage.mjs'
@@ -35,6 +36,8 @@ jobs:
           node-version: '22'
       - name: Generate Builder Mode artwork
         run: node scripts/generate_builder.mjs
+      - name: Verify SVG motion in headless Chrome
+        run: node scripts/test_builder_motion.mjs
       - name: Generate navigation and equipment artwork
         run: node scripts/generate_ui.mjs
       - name: Generate animated chapter transitions
