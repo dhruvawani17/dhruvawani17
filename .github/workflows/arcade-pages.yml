@@ -1,0 +1,36 @@
+name: Deploy Commit Snake arcade
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'arcade/**'
+      - '.github/workflows/arcade-pages.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: commit-snake-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate game JavaScript
+        run: |
+          python -c "import re,pathlib; s=pathlib.Path('arcade/index.html').read_text(); pathlib.Path('/tmp/game.js').write_text(re.search(r'<script>([\\s\\S]*?)</script>',s).group(1))"
+          node --check /tmp/game.js
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: arcade
+      - name: Deploy arcade
+        id: deployment
+        uses: actions/deploy-pages@v4

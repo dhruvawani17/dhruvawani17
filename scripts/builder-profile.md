@@ -127,7 +127,15 @@ B.Tech in Artificial Intelligence & Data Science at K. J. Somaiya Institute of T
 
 ## 🚀 Commit voyage
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-voyage-dark.svg"><img alt="Animated spacecraft traveling across actual GitHub contribution days." src="assets/builder-voyage-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-voyage-dark.svg"><img alt="Commit Voyage: animated greetings, snake arcade demonstration, and the actual contribution calendar." src="assets/builder-voyage-light.svg" width="100%"></picture>
+
+<div align="center">
+
+**👋 Hello, traveler!** Watch the animated welcome, snake demo, and real contribution calendar. The effects finish on the untouched graph.
+
+[🎮 Explore Commit Snake — game source](https://github.com/dhruvawani17/dhruvawani17/tree/main/arcade) · [Arcade deployment](https://github.com/dhruvawani17/dhruvawani17/actions/workflows/arcade-pages.yml)
+
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/singularity-hero-dark.svg">
