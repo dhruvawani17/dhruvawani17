@@ -6,6 +6,7 @@ on:
     paths:
       - 'scripts/update_telemetry.py'
       - 'scripts/update_singularity.mjs'
+      - 'scripts/generate_signal.mjs'
       - 'scripts/vendor/readme-templates/**'
       - '.github/workflows/telemetry.yml'
   schedule:
@@ -28,6 +29,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Generate signature artwork
+        run: node scripts/generate_signal.mjs
       - name: Generate Singularity artwork
         run: node scripts/update_singularity.mjs
         env:
@@ -36,12 +39,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Validate generated SVGs
-        run: python -c "import pathlib, xml.etree.ElementTree as ET; files=list(pathlib.Path('assets').glob('singularity-*.svg')); assert len(files)==6; [ET.parse(f) for f in files]"
+        run: python -c "import pathlib, xml.etree.ElementTree as ET; files=list(pathlib.Path('assets').glob('singularity-*.svg')); assert len(files)==6; files+=list(pathlib.Path('assets').glob('signal-*.svg')); assert len(files)==10; [ET.parse(f) for f in files]"
       - name: Commit updated metrics
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md assets/singularity-*.svg
+          git add README.md assets/singularity-*.svg assets/signal-*.svg
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public profile telemetry'
             git push

@@ -60,8 +60,9 @@ const hero=picture('hero','Dhruva Wani — Project Horizon, animated black hole 
 const telemetry=picture('telemetry','Mission telemetry — contribution orbit, active days, streak, stars, followers and language composition');
 const end=picture('end','End of transmission — build beyond the horizon');
 let readme=readFileSync('README.md','utf8');
-if(!/^<picture>[\s\S]*?<\/picture>/.test(readme))throw Error('Expected existing header');
-readme=readme.replace(/^<picture>[\s\S]*?<\/picture>/,hero);
+const heroPattern=/<picture>\s*<source[^>]*srcset="assets\/singularity-hero-dark\.svg"[^>]*>\s*<img[^>]*>\s*<\/picture>/;
+if(!heroPattern.test(readme))throw Error('Expected existing Singularity artwork');
+readme=readme.replace(heroPattern,hero);
 if(!readme.includes('assets/singularity-telemetry-light.svg')){
   if(!readme.includes('<!-- TELEMETRY:START -->'))throw Error('Telemetry marker missing');
   readme=readme.replace('<!-- TELEMETRY:START -->',telemetry+'\n\n<!-- TELEMETRY:START -->');
