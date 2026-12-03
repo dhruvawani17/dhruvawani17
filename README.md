@@ -74,4 +74,4 @@ Open to paid technical internships and collaborations in AI/ML, software enginee
   <img alt="End of transmission — build beyond the horizon" src="assets/singularity-end-light.svg" width="100%">
 </picture>
 
-<sub>Artwork: Singularity from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates v1.7.0</a> (GPL-3.0); terminal inspired by <a href="https://github.com/Andrew6rant/Andrew6rant">Andrew6rant</a>. Generated from GitHub profile data.</sub>
+
