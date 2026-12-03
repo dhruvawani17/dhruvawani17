@@ -50,8 +50,8 @@ const opts={missionName:'Project Horizon',signoff:'Build beyond the horizon'};
 const outputs={};
 for(const theme of ['dark','light']){
   outputs['assets/singularity-hero-'+theme+'.svg']=heroSvg(p,theme,opts);
-  outputs['assets/singularity-telemetry-'+theme+'.svg']=telemetrySvg(p,theme,opts);
-  outputs['assets/singularity-end-'+theme+'.svg']=transmissionEndSvg(p,theme,opts);
+  outputs['assets/singularity-telemetry-'+theme+'.svg']=telemetrySvg(p,theme,opts).replace(/(\.scan\{animation:scan )[^}]+}/,'$1'+'7s cubic-bezier(.4,0,.2,1) infinite}');
+  outputs['assets/singularity-end-'+theme+'.svg']=transmissionEndSvg(p,theme,opts).replace('</style>','@keyframes horizonBreath{0%,100%{opacity:1}50%{opacity:.64}}.sun{animation:horizonBreath 5s ease-in-out infinite} </style>');
   outputs['assets/builder-voyage-'+theme+'.svg']=voyageSvg(p,theme);
 }
 for(const [path,svg] of Object.entries(outputs)){

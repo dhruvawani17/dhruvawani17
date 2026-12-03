@@ -14,3 +14,7 @@ The new design uses scripts/generate_builder.mjs for 16 original SVG assets and 
 
 ## Commit Snake arcade
 The Commit Voyage SVG now includes a finite greeting sequence and serpentine snake demo over real contribution days. Temporary food effects do not change the graph. The independently playable game is in arcade/index.html. The dedicated Pages workflow publishes only the arcade directory; if Pages is not enabled, select GitHub Actions as the publishing source in Settings > Pages and run Deploy Commit Snake arcade. The game is local-only: no account, analytics or data submission. Its score is a game score, not GitHub contributions.
+
+
+## Continuous voyage
+Builder Mode and UI effects loop indefinitely (reduced-motion preference disables animation). The 32-second Commit Voyage loops greeting, calendar, snake, and restored graph. A static greeting precedes the graphic for visitors who arrive mid-loop. The original Singularity renderer remains vendored unchanged; ambient scans and closing glow are adapted in generated assets. Five animated chapter transitions establish a scroll narrative. GitHub does not provide scroll-triggered JavaScript inside README images; animations are CSS timelines, not viewport-controlled.

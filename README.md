@@ -25,6 +25,8 @@ I build systems that **sense, reason and act** — turning real-world problems i
 
 </div>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey/chapter-01-dark.svg"><img alt="Chapter 01 of 05" src="assets/journey/chapter-01-light.svg" width="100%"></picture>
+
 ## 🪐 Worlds I've built
 
 <div align="center">
@@ -54,6 +56,8 @@ I build systems that **sense, reason and act** — turning real-world problems i
 
 More experiments: [Hospital Management](https://github.com/dhruvawani17/hospital-1) · [LifeOS Agent](https://github.com/dhruvawani17/LifeOS-agent) · Datanex (AI-assisted data workflow concept).
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey/chapter-02-dark.svg"><img alt="Chapter 02 of 05" src="assets/journey/chapter-02-light.svg" width="100%"></picture>
+
 ## 🏆 Achievement collection
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-achievements-dark.svg"><img alt="Collectible achievements: Google Student Ambassador top 50, AWS Student Builder Campus Leader, Microsoft certifications, Oracle certifications, author at 14 and open-source contributor." src="assets/builder-achievements-light.svg" width="100%"></picture>
@@ -66,6 +70,8 @@ More experiments: [Hospital Management](https://github.com/dhruvawani17/hospital
 | **Oracle** | Generative AI Professional · Foundations Associate |
 | **Author** | Wrote *The Secrets to Master Your Mind* at age 14 |
 | **Open source** | Contributions including [Accomplish](https://github.com/dhruvawani17/accomplish) |
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey/chapter-03-dark.svg"><img alt="Chapter 03 of 05" src="assets/journey/chapter-03-light.svg" width="100%"></picture>
 
 ## ⚡ Equipment loadout
 
@@ -125,13 +131,19 @@ B.Tech in Artificial Intelligence & Data Science at K. J. Somaiya Institute of T
 
 </details>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey/chapter-04-dark.svg"><img alt="Chapter 04 of 05" src="assets/journey/chapter-04-light.svg" width="100%"></picture>
+
 ## 🚀 Commit voyage
+
+**👋 Hey, traveler! Glad you made it this far. Welcome to my universe.**
+
+Take a moment to watch a greeting, a real year of building, and a little arcade adventure — on repeat.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-voyage-dark.svg"><img alt="Commit Voyage: animated greetings, snake arcade demonstration, and the actual contribution calendar." src="assets/builder-voyage-light.svg" width="100%"></picture>
 
 <div align="center">
 
-**👋 Hello, traveler!** Watch the animated welcome, snake demo, and real contribution calendar. The effects finish on the untouched graph.
+**The voyage never ends.** The animated snake explores the calendar, the real graph is restored, and the greeting returns.
 
 **[🎮 PLAY COMMIT SNAKE ↗](https://dhruvawani17.github.io/dhruvawani17/)** · [Game source](https://github.com/dhruvawani17/dhruvawani17/tree/main/arcade) · [Deployment status](https://github.com/dhruvawani17/dhruvawani17/actions/workflows/arcade-pages.yml)
 
@@ -159,6 +171,8 @@ B.Tech in Artificial Intelligence & Data Science at K. J. Somaiya Institute of T
 
 </details>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/journey/chapter-05-dark.svg"><img alt="Chapter 05 of 05" src="assets/journey/chapter-05-light.svg" width="100%"></picture>
+
 ## 💫 This README is a project, too
 
 Every animated scene here is built with self-contained SVG and code. My contribution calendar and Singularity artwork use real GitHub data, automatically refreshed each week.
@@ -176,4 +190,4 @@ Open to paid technical internships, collaborations and interesting engineering p
 
 </details>
 
-<sub>Original Builder Mode artwork and conceptual project illustrations. Singularity artwork from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates v1.7.0</a> (GPL-3.0). Terminal inspired by <a href="https://github.com/Andrew6rant/Andrew6rant">Andrew6rant</a>. Contribution counts are real; project artwork is illustrative. Animations have reduced-motion fallbacks.</sub>
+<sub>Original Builder Mode artwork and conceptual project illustrations. Singularity artwork from <a href="https://github.com/Dr-At0mic/README-Templates">README Templates v1.7.0</a> (GPL-3.0). Terminal inspired by <a href="https://github.com/Andrew6rant/Andrew6rant">Andrew6rant</a>. Contribution counts are real; project artwork is illustrative. Ambient animations loop continuously; reduced-motion preferences are respected.</sub>

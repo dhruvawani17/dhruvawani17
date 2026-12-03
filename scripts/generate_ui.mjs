@@ -313,7 +313,7 @@ const config={
 function uiAssets(config){
  const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
  const themes={dark:{bg:"#08091b",card:"#121530",ink:"#f8f6ff",muted:"#aeb9da",line:"#38356a",cyan:"#54f5ef",blue:"#70b5ff",pink:"#ff6bd6",purple:"#a48cff",gold:"#ffdc79"},light:{bg:"#eef4ff",card:"#f9faff",ink:"#172247",muted:"#485782",line:"#a3a9d6",cyan:"#007e87",blue:"#125aa2",pink:"#b01b86",purple:"#6844d8",gold:"#946100"}};
- const css=`<style>.mark{transform-box:fill-box;transform-origin:center;animation:mark 2.8s ease-in-out 2}.spark{animation:spark 2.2s ease-in-out 3}.dash{animation:dash 3s linear 2}.shine{animation:shine 3.6s ease-in-out 2}@keyframes mark{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.8px)}}@keyframes spark{0%,100%{opacity:1}50%{opacity:.25}}@keyframes dash{to{stroke-dashoffset:-48}}@keyframes shine{0%,100%{opacity:.2}50%{opacity:.8}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>`;
+ const css=`<style>.mark{transform-box:fill-box;transform-origin:center;animation:mark 2.8s ease-in-out infinite}.spark{animation:spark 2.2s ease-in-out infinite}.dash{animation:dash 3s linear infinite}.shine{animation:shine 3.6s ease-in-out infinite}@keyframes mark{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.8px)}}@keyframes spark{0%,100%{opacity:1}50%{opacity:.25}}@keyframes dash{to{stroke-dashoffset:-48}}@keyframes shine{0%,100%{opacity:.2}50%{opacity:.8}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>`;
  const icon=(name,c)=>{
  const shape={
  globe:`<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/>`,
