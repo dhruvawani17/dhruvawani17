@@ -2,6 +2,7 @@
 // Generate the original Singularity theme using real public GitHub profile data.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { heroSvg, telemetrySvg, transmissionEndSvg } from './vendor/readme-templates/src/templates/singularity/art.js';
+import { voyageSvg } from './commit_voyage.mjs';
 const login = 'dhruvawani17';
 const token = process.env.GH_TOKEN;
 if (!token) throw Error('GH_TOKEN is missing');
@@ -51,6 +52,7 @@ for(const theme of ['dark','light']){
   outputs['assets/singularity-hero-'+theme+'.svg']=heroSvg(p,theme,opts);
   outputs['assets/singularity-telemetry-'+theme+'.svg']=telemetrySvg(p,theme,opts);
   outputs['assets/singularity-end-'+theme+'.svg']=transmissionEndSvg(p,theme,opts);
+  outputs['assets/builder-voyage-'+theme+'.svg']=voyageSvg(p,theme);
 }
 for(const [path,svg] of Object.entries(outputs)){
   if(!svg.startsWith('<svg')||!svg.endsWith('</svg>')||/\b(?:NaN|Infinity|undefined)\b/.test(svg))throw Error('Invalid generated SVG: '+path);
@@ -74,4 +76,4 @@ if(!readme.includes('assets/singularity-end-light.svg')){
 mkdirSync('assets',{recursive:true});
 for(const [path,svg] of Object.entries(outputs))writeFileSync(path,svg+'\n');
 writeFileSync('README.md',readme);
-console.log('Generated 6 Singularity SVGs from '+days.length+' contribution days, '+calendar.totalContributions+' contributions and '+repos.length+' original public repositories.');
+console.log('Generated Singularity and contribution voyage SVGs from '+days.length+' contribution days, '+calendar.totalContributions+' contributions and '+repos.length+' original public repositories.');
