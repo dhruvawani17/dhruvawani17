@@ -133,7 +133,9 @@ B.Tech in Artificial Intelligence & Data Science at K. J. Somaiya Institute of T
 
 **👋 Hello, traveler!** Watch the animated welcome, snake demo, and real contribution calendar. The effects finish on the untouched graph.
 
-[🎮 Explore Commit Snake — game source](https://github.com/dhruvawani17/dhruvawani17/tree/main/arcade) · [Arcade deployment](https://github.com/dhruvawani17/dhruvawani17/actions/workflows/arcade-pages.yml)
+**[🎮 PLAY COMMIT SNAKE ↗](https://dhruvawani17.github.io/dhruvawani17/)** · [Game source](https://github.com/dhruvawani17/dhruvawani17/tree/main/arcade) · [Deployment status](https://github.com/dhruvawani17/dhruvawani17/actions/workflows/arcade-pages.yml)
+
+<sub>The playable arcade opens on GitHub Pages once the deployment succeeds. The animated demonstration above runs directly in this README.</sub>
 
 </div>
 
