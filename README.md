@@ -1,62 +1,63 @@
-<h1 align="center">Hi 👋, I'm DHRUVA WANI</h1>
-<h3 align="center">🚀 A Passionate Full Stack Developer and AI-ML engineer from India</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Dhruva Wani — AI/ML, software engineering and intelligent systems" src="assets/hero-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <!-- <img src="https://github-profile-trophy.vercel.app/?username=dhruvawani17&theme=radical&row=1&column=6&margin-w=15&margin-h=16" alt="trophies"/> -->
-  </a>
-</p>
+# Dhruva Wani
+
+**AI/ML • Full-stack engineering • Real-time agents • Data systems**
+
+I build intelligent software that connects machine learning, real-world data and usable products. I'm pursuing a B.Tech in Artificial Intelligence & Data Science at K. J. Somaiya Institute of Technology, Mumbai.
+
+[Portfolio](https://dhruvawani.tech) · [LinkedIn](https://www.linkedin.com/in/dhruvawani17/) · [Technical writing](https://medium.com/@dhruva_wani_17) · [Email](mailto:dhruvawani17@gmail.com) · [X](https://twitter.com/Dhruva_wani_17)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img alt="Developer terminal: Python, JavaScript, TypeScript, AI agents, computer vision, cloud and data engineering" src="assets/terminal-light.svg" width="100%">
+</picture>
+
+## 01 / Selected work
+
+| Project | What it does | Engineering focus |
+| :--- | :--- | :--- |
+| [**AquaTrace**](https://github.com/dhruvawani17/AquaTrace) | Multimodal flood intelligence and early warning | Computer vision · temporal analysis · cloud deployment |
+| [**AI Voice Agents**](https://github.com/dhruvawani17/ten-days-of-voice-agents-2025) | Real-time conversational agents for practical workflows | LiveKit · Deepgram · Murf · Gemini |
+| [**ENSO Risk Modeling**](https://github.com/dhruvawani17/el-nino) | Regional climate-risk estimation and scenario analysis | LightGBM · validation · data science |
+| [**AI Literacy Bridge**](https://github.com/dhruvawani17/ai-literacy-bridge) | AI-assisted learning experiences | Next.js · LLMs · voice interaction |
+| [**Hospital Management**](https://github.com/dhruvawani17/hospital-1) | Full-stack healthcare management application | React · Next.js · Firestore · Gemini |
+
+Also building **Datanex**, an AI-assisted data workflow concept spanning cleaning, exploratory analysis, natural-language questions and machine learning.
+
+## 02 / Engineering toolkit
+
+| Domain | Technologies |
+| :--- | :--- |
+| Languages | Python · JavaScript · TypeScript · Java · C · C++ · SQL |
+| AI & ML | scikit-learn · LightGBM · OpenCV · YOLO · Transformers · Gemini API |
+| Agents & voice | LangChain · LangGraph · LiveKit · Deepgram · Murf |
+| Full stack | React · Next.js · Node.js · Express · Tailwind CSS |
+| Data & cloud | PostgreSQL · MongoDB · Firebase · Qdrant · Apache Airflow · Docker · AWS |
+
+## 03 / Beyond the code
+
+- **Google Student Ambassador** — recognized among the top 50 ambassadors in the program.
+- **AWS Student Builder Campus Leader** — selected for the campus leadership program; recognized in the AWS Builder Challenge.
+- **Microsoft certifications** — AI-900, DP-700 and AI-103.
+- **Oracle certifications** — Generative AI Professional and Foundations Associate.
+- **Open source** — contributions to projects including [Accomplish](https://github.com/dhruvawani17/accomplish).
+- **Author** — *The Secrets to Master Your Mind*, written at age 14.
+
+## 04 / GitHub telemetry
+
+<!-- TELEMETRY:START -->
+Public repository metrics will appear here after the first telemetry workflow run.
+<!-- TELEMETRY:END -->
+
+## 05 / Let's build
+
+Open to paid technical internships and collaborations in AI/ML, software engineering and full-stack development.
+
+[Explore my repositories](https://github.com/dhruvawani17?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/dhruvawani17/) · [Get in touch](mailto:dhruvawani17@gmail.com)
 
 ---
-
-### 💡 About Me
-
-- 🌱 I’m currently learning **Deep Learning** & **System Design**  
-- ✍️ I regularly write on **[Medium](https://medium.com/@dhruva_wani_17)**  
-- 📫 Reach me at **dhruvawani17@gmail.com**  
-- 📄 Know about my experiences: [**My Resume**](https://drive.google.com/file/d/1PoIc5H4F-CIB0PBgrNW2bd-1g0XaBs5M/view?usp=sharing)
-
----
-
-### 🌐 Connect with me
-<p align="left">
-<a href="https://twitter.com/Dhruva_wani_17" target="_blank"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white" height="30"></a>
-<a href="https://linkedin.com/in/dhruvawani17" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" height="30"></a>
-<a href="https://instagram.com/dhruva_wani_17" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" height="30"></a>
-<a href="https://medium.com/@dhruva_wani_17" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white" height="30"></a>
-<a href="https://www.youtube.com/c/dhruvawani" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white" height="30"></a>
-<a href="https://www.leetcode.com/dhruvawani17" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=white" height="30"></a>
-</p>
-
----
-
-### 🛠️ Languages and Tools
-<p align="left">
-<a href="https://reactjs.org/"><img src="https://skillicons.dev/icons?i=react,nextjs,typescript,tailwind,nodejs,express,mongodb,mysql,postgresql,redis,java,python,c,bootstrap,html,css,js,figma,docker,kubernetes,aws,azure,gcp,firebase,postman,git" /></a>
-</p>
-
----
-
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhruvawani17&theme=radical&v=3" alt="streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhruvawani17&show_icons=true&theme=radical&v=2" alt="stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dhruvawani17&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2&v=5" height="150" alt="languages graph" />
-</p>
-
-
----
-
-### 🏆 Achievements
-- ✍️ **Author of the book _“The Secrets to Master Your Mind”_** 
-- 🚀 Built and deployed **multiple full‑stack projects** on cloud platforms  
-- 📖 Regularly publish **technical articles** on Medium
----
-
-💙 *If you like my work, feel free to ⭐ my repositories and connect with me!*
-
+<sub>Original theme-aware SVG artwork. Design inspiration: <a href="https://github.com/Dr-At0mic/README-Templates">README Templates</a> and <a href="https://github.com/Andrew6rant/Andrew6rant">Andrew6rant</a>.</sub>
