@@ -18,3 +18,7 @@ The Commit Voyage SVG now includes a finite greeting sequence and serpentine sna
 
 ## Continuous voyage
 Builder Mode and UI effects loop indefinitely (reduced-motion preference disables animation). The 32-second Commit Voyage loops greeting, calendar, snake, and restored graph. A static greeting precedes the graphic for visitors who arrive mid-loop. The original Singularity renderer remains vendored unchanged; ambient scans and closing glow are adapted in generated assets. Five animated chapter transitions establish a scroll narrative. GitHub does not provide scroll-triggered JavaScript inside README images; animations are CSS timelines, not viewport-controlled.
+
+
+## Pixel transmission
+The Commit Voyage greeting is now a 5×7 bitmap message formed only by the calendar cells (HELLO! / WELCOME), followed by the real graph and a looping snake. All artistic effects use separate visual layers; the actual dates and counts are unchanged. CSS animations repeat every 24 seconds. GitHub README SVG images cannot reliably detect scrolling into view or restart on viewport entry; the replay links open the artwork separately. Reduced-motion preferences display the actual graph without animation.

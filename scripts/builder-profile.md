@@ -135,19 +135,13 @@ B.Tech in Artificial Intelligence & Data Science at K. J. Somaiya Institute of T
 
 ## 🚀 Commit voyage
 
-**👋 Hey, traveler! Glad you made it this far. Welcome to my universe.**
-
-Take a moment to watch a greeting, a real year of building, and a little arcade adventure — on repeat.
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-voyage-dark.svg"><img alt="Commit Voyage: animated greetings, snake arcade demonstration, and the actual contribution calendar." src="assets/builder-voyage-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-voyage-dark.svg"><img alt="Contribution squares spell HELLO! and WELCOME, transform into my real contribution graph, and host a looping snake animation." src="assets/builder-voyage-light.svg" width="100%"></picture>
 
 <div align="center">
 
-**The voyage never ends.** The animated snake explores the calendar, the real graph is restored, and the greeting returns.
+[Replay animation — dark](https://raw.githubusercontent.com/dhruvawani17/dhruvawani17/main/assets/builder-voyage-dark.svg) · [Replay — light](https://raw.githubusercontent.com/dhruvawani17/dhruvawani17/main/assets/builder-voyage-light.svg) · **[🎮 PLAY COMMIT SNAKE ↗](https://dhruvawani17.github.io/dhruvawani17/)**
 
-**[🎮 PLAY COMMIT SNAKE ↗](https://dhruvawani17.github.io/dhruvawani17/)** · [Game source](https://github.com/dhruvawani17/dhruvawani17/tree/main/arcade) · [Deployment status](https://github.com/dhruvawani17/dhruvawani17/actions/workflows/arcade-pages.yml)
-
-<sub>The playable arcade opens on GitHub Pages once the deployment succeeds. The animated demonstration above runs directly in this README.</sub>
+<sub>Pixel greetings are artistic effects; the contribution graph and counts are real. <a href="https://github.com/dhruvawani17/dhruvawani17/actions/workflows/arcade-pages.yml">Arcade deployment status</a> · <a href="https://github.com/dhruvawani17/dhruvawani17/tree/main/arcade">Game source</a></sub>
 
 </div>
 
