@@ -7,6 +7,7 @@ on:
       - 'scripts/update_telemetry.py'
       - 'scripts/update_singularity.mjs'
       - 'scripts/generate_builder.mjs'
+      - 'scripts/generate_ui.mjs'
       - 'scripts/commit_voyage.mjs'
       - 'scripts/builder-profile.md'
       - 'scripts/vendor/readme-templates/**'
@@ -33,6 +34,8 @@ jobs:
           node-version: '22'
       - name: Generate Builder Mode artwork
         run: node scripts/generate_builder.mjs
+      - name: Generate navigation and equipment artwork
+        run: node scripts/generate_ui.mjs
       - name: Generate Singularity artwork
         run: node scripts/update_singularity.mjs
         env:
@@ -41,12 +44,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Validate generated SVGs
-        run: python -c "import pathlib, xml.etree.ElementTree as ET; files=list(pathlib.Path('assets').glob('singularity-*.svg')); assert len(files)==6; files+=list(pathlib.Path('assets').glob('builder-*.svg')); assert len(files)==24; [ET.parse(f) for f in files]"
+        run: python -c "import pathlib, xml.etree.ElementTree as ET; files=list(pathlib.Path('assets').glob('singularity-*.svg')); assert len(files)==6; files+=list(pathlib.Path('assets').glob('builder-*.svg')); assert len(files)==24; ui=list(pathlib.Path('assets/ui').glob('*.svg')); assert len(ui)==26; [ET.parse(f) for f in files+ui]"
       - name: Commit updated metrics
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md assets/singularity-*.svg assets/builder-*.svg
+          git add README.md assets/singularity-*.svg assets/builder-*.svg assets/ui
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public profile telemetry'
             git push

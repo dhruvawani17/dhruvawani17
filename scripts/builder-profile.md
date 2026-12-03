@@ -8,9 +8,20 @@
 
 I build systems that **sense, reason and act** — turning real-world problems into intelligent software.
 
-[🌐 Portfolio](https://dhruvawani.tech)  ·  [LinkedIn](https://www.linkedin.com/in/dhruvawani17/)  ·  [Writing](https://medium.com/@dhruva_wani_17)  ·  [X](https://twitter.com/Dhruva_wani_17)  ·  [Email](mailto:dhruvawani17@gmail.com)
+<p align="center">
+<a href="https://dhruvawani.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-portfolio-dark.svg"><img alt="Portfolio" src="assets/ui/link-portfolio-light.svg" width="126"></picture></a>
+<a href="https://www.linkedin.com/in/dhruvawani17/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-linkedin-dark.svg"><img alt="LinkedIn" src="assets/ui/link-linkedin-light.svg" width="124"></picture></a>
+<a href="https://medium.com/@dhruva_wani_17"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-writing-dark.svg"><img alt="Writing" src="assets/ui/link-writing-light.svg" width="112"></picture></a>
+<a href="https://twitter.com/Dhruva_wani_17"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-x-dark.svg"><img alt="X" src="assets/ui/link-x-light.svg" width="75"></picture></a>
+<a href="mailto:dhruvawani17@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-email-dark.svg"><img alt="Email" src="assets/ui/link-email-light.svg" width="105"></picture></a>
+</p>
 
-[Projects](#-worlds-ive-built) · [Achievements](#-achievement-collection) · [Tech stack](#-equipment-loadout) · [Activity](#-commit-voyage)
+<p align="center">
+<a href="#-worlds-ive-built"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-projects-dark.svg"><img alt="Projects" src="assets/ui/link-projects-light.svg" width="118"></picture></a>
+<a href="#-achievement-collection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-achievements-dark.svg"><img alt="Achievements" src="assets/ui/link-achievements-light.svg" width="153"></picture></a>
+<a href="#-equipment-loadout"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-stack-dark.svg"><img alt="Tech stack" src="assets/ui/link-stack-light.svg" width="137"></picture></a>
+<a href="#-commit-voyage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/link-activity-dark.svg"><img alt="Activity" src="assets/ui/link-activity-light.svg" width="115"></picture></a>
+</p>
 
 </div>
 
@@ -58,7 +69,46 @@ More experiments: [Hospital Management](https://github.com/dhruvawani17/hospital
 
 ## ⚡ Equipment loadout
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/builder-stack-dark.svg"><img alt="Engineering toolkit: languages, AI and agents, web and voice, data and cloud." src="assets/builder-stack-light.svg" width="100%"></picture>
+**Choose a module to explore the tools I use and the projects where I put them to work.** Each module opens directly here on GitHub.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/module-languages-dark.svg"><img alt="Code arsenal — expand to explore" src="assets/ui/module-languages-light.svg" width="100%"></picture></summary>
+<p>Core programming, APIs, algorithms and data processing.</p>
+<p><strong>Explore tools:</strong><br><a href="https://www.python.org/">Python</a> · <a href="https://www.typescriptlang.org/">TypeScript</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a> · <a href="https://www.java.com/">Java</a> · <a href="https://isocpp.org/">C / C++</a> · <a href="https://www.postgresql.org/docs/current/tutorial-sql.html">SQL</a></p>
+<p><strong>See it in action:</strong><br><a href="https://github.com/dhruvawani17/el-nino">ENSO modeling</a> · <a href="https://github.com/dhruvawani17/AquaTrace">AquaTrace</a></p>
+</details>
+</td>
+<td width="50%" valign="top">
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/module-ai-dark.svg"><img alt="Intelligence core — expand to explore" src="assets/ui/module-ai-light.svg" width="100%"></picture></summary>
+<p>Vision pipelines, model validation, reasoning agents and multimodal AI.</p>
+<p><strong>Explore tools:</strong><br><a href="https://scikit-learn.org/">scikit-learn</a> · <a href="https://lightgbm.readthedocs.io/">LightGBM</a> · <a href="https://opencv.org/">OpenCV</a> · <a href="https://docs.ultralytics.com/">YOLO</a> · <a href="https://ai.google.dev/">Gemini</a> · <a href="https://www.langchain.com/langgraph">LangGraph</a> · <a href="https://huggingface.co/docs/transformers/">Transformers</a> · <a href="https://www.langchain.com/">LangChain</a></p>
+<p><strong>See it in action:</strong><br><a href="https://github.com/dhruvawani17/AquaTrace">AquaTrace</a> · <a href="https://github.com/dhruvawani17/el-nino">ENSO modeling</a></p>
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/module-web-dark.svg"><img alt="Experience engine — expand to explore" src="assets/ui/module-web-light.svg" width="100%"></picture></summary>
+<p>Responsive interfaces, API integrations, real-time speech and conversational applications.</p>
+<p><strong>Explore tools:</strong><br><a href="https://react.dev/">React</a> · <a href="https://nextjs.org/">Next.js</a> · <a href="https://nodejs.org/">Node.js</a> · <a href="https://livekit.io/">LiveKit</a> · <a href="https://deepgram.com/">Deepgram</a> · <a href="https://murf.ai/">Murf</a> · <a href="https://expressjs.com/">Express</a> · <a href="https://tailwindcss.com/">Tailwind CSS</a></p>
+<p><strong>See it in action:</strong><br><a href="https://github.com/dhruvawani17/ten-days-of-voice-agents-2025">Voice Agents</a> · <a href="https://github.com/dhruvawani17/hospital-1">Hospital Management</a></p>
+</details>
+</td>
+<td width="50%" valign="top">
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/module-cloud-dark.svg"><img alt="Infrastructure bay — expand to explore" src="assets/ui/module-cloud-light.svg" width="100%"></picture></summary>
+<p>Databases, vector search, orchestration, containers and deployment.</p>
+<p><strong>Explore tools:</strong><br><a href="https://www.postgresql.org/">PostgreSQL</a> · <a href="https://www.mongodb.com/">MongoDB</a> · <a href="https://qdrant.tech/">Qdrant</a> · <a href="https://airflow.apache.org/">Airflow</a> · <a href="https://www.docker.com/">Docker</a> · <a href="https://aws.amazon.com/">AWS</a> · <a href="https://firebase.google.com/">Firebase</a></p>
+<p><strong>See it in action:</strong><br><a href="https://github.com/dhruvawani17/AquaTrace">AquaTrace</a> · <a href="https://github.com/dhruvawani17/hospital-1">Hospital Management</a></p>
+</details>
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>Open developer terminal / full technical profile</b></summary>
