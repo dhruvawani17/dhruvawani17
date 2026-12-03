@@ -4,7 +4,7 @@
 .end{animation:rise 1.6s cubic-bezier(0.16, 1, 0.3, 1) .9s both}
 @keyframes sunrise{from{opacity:0;transform:scale(.4,.2)}}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}}
-@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }@keyframes horizonBreath{0%,100%{opacity:1}50%{opacity:.64}}.sun{animation:horizonBreath 5s ease-in-out infinite} </style>
 <defs>
   <clipPath id="frame"><rect width="1200" height="170" rx="14"/></clipPath>
   <radialGradient id="sun" cx="600" cy="134" r="420" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 134) scale(1 0.32) translate(-600 -134)">
