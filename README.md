@@ -50,7 +50,11 @@ Also building **Datanex**, an AI-assisted data workflow concept spanning cleanin
 ## 04 / GitHub telemetry
 
 <!-- TELEMETRY:START -->
-Public repository metrics will appear here after the first telemetry workflow run.
+| Public original repositories | Stars on those repositories | Primary languages | Followers |
+| :---: | :---: | :---: | :---: |
+| **49** | **22** | **7** | **5** |
+
+<sub>Public GitHub REST API snapshot · 2026-12-03 UTC. Primary languages count repository-level language labels, not proficiency.</sub>
 <!-- TELEMETRY:END -->
 
 ## 05 / Let's build
